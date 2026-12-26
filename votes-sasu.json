@@ -1,9 +1,9 @@
 
 {
-    "wartungen": false,
+    "wartungen": true,
     "countdown": {
-        "enabled": false,
+        "enabled": true,
         "date": "01/01/2027",
-        "time": "13:30"
+        "time": "00:00"
     }
 }
