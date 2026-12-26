@@ -1,6 +1,6 @@
 
 {
-    "wartungen": true,
+    "wartungen": false,
     "countdown": {
         "enabled": true,
         "date": "01/01/2027",
